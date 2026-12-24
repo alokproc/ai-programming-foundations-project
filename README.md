@@ -6,7 +6,7 @@ This project builds a complete, reproducible data workflow in Python. A single J
 
 **Dataset:** Wine Quality, UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/186/wine+quality
 
-The two dataset files, `winequality-red.csv` and `winequality-white.csv`, are included in this repository next to the notebook.
+The dataset file, `winequality.csv` (6,497 rows, 13 columns), is included in this repository next to the notebook.
 
 ## How to Run the Project
 
@@ -53,7 +53,8 @@ pip freeze > requirements.txt
 | File | Purpose |
 |---|---|
 | `data_workflow.ipynb` | The complete data workflow |
-| `winequality-red.csv`, `winequality-white.csv` | The dataset |
+| `winequality.csv` | The dataset |
+| `source_data/` | Original UCI files and the script that combined them |
 | `requirements.txt` | Package versions for reproducibility |
 | `module_summary.pdf` | Written report with explanations and references |
 | `figures/` | Charts saved by the notebook |
